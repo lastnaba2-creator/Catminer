@@ -1,0 +1,16 @@
+name: CatMinerPlugin
+version: 1.0.0
+main: me.catminer.CatMinerPlugin
+api-version: '1.20'
+description: Punch with an empty hand and everyone sees a cat doing the mining.
+commands:
+  catminer:
+    description: Toggle the cat effect for yourself or reload the config
+    usage: /catminer <toggle|reload>
+permissions:
+  catminer.use:
+    description: Turn into a punching cat when punching with an empty hand
+    default: true
+  catminer.reload:
+    description: Reload the CatMiner config
+    default: op

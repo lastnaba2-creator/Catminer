@@ -1,0 +1,25 @@
+# How long (in ticks, 20 = 1 second) the cat stays after your last punch.
+hold-ticks: 10
+
+# Make the real player model invisible while the cat is shown.
+hide-player: true
+
+# RANDOM, or one of: TABBY, BLACK, RED, SIAMESE, BRITISH_SHORTHAIR, CALICO,
+# PERSIAN, RAGDOLL, WHITE, JELLIE, ALL_BLACK
+cat-type: RANDOM
+
+# Shift the cat this many blocks behind where the player is facing.
+offset-back: 0.25
+
+# --- Punch animation ---
+# How long one punch lasts, in ticks (6 matches the vanilla arm swing).
+punch-ticks: 6
+
+# How far (blocks) the cat lunges forward at the peak of a punch.
+lunge: 0.6
+
+# How high (blocks) the cat hops at the peak of a punch.
+hop: 0.2
+
+# How many degrees the cat's head dips down at the peak of a punch.
+head-dip: 35.0
